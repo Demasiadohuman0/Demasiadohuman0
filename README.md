@@ -1,69 +1,45 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+## Hi there! 👋
 
-###
+I am a Software Developer and AI Specialist with a background that combines creativity, technical discipline, and strategic vision. My experience spans the development of web and mobile applications, UI/UX design, and digital projects focused on delivering efficient and scalable technological solutions.
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-</div>
+## About Me
 
-###
+Currently based in Mexico, I am on a journey to enhance my skills in software development. My goal is to create impactful applications and learn as much as I can along the way. I believe in continuous learning and collaboration.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
-</div>
+## Skills & Technologies
 
-###
+html,css,nodejs,react,express,git,docker,graphql,mysql,postgres,bootstrap
 
-<h1 align="center">Hey there 👋</h1>
+## Top Projects
 
-###
+- [Portafolio](https://github.com/Demasiadohuman0/portafolio): A personal portfolio showcasing my projects and skills. (Language: JavaScript, Stars: 0, Forks: 0)
+- [Spoti-Clone](https://github.com/Demasiadohuman0/Spoti-Clone): A copy of Spotify's UI. Here you will find the necessary files to run it on your own server. (Language: TypeScript, Stars: 0, Forks: 0)
+- [Snacks Olivo](https://github.com/Demasiadohuman0/snacks-olivo): A website project for Snacks Olivo. (Language: TypeScript, Stars: 0, Forks: 0)
+- [Clonekeep](https://github.com/Demasiadohuman0/clonekeep): A project to keep my favorite things organized. (Language: Not Specified, Stars: 0, Forks: 0)
+- [Demasiadohuman0](https://github.com/Demasiadohuman0/Demasiadohuman0): My main repository for various projects and experiments. (Language: Not Specified, Stars: 0, Forks: 0)
 
-<h3 align="left">👩‍💻  About Me: I am a Software Developer and AI Specialist with a background that combines creativity, technical discipline, and strategic vision. My experience spans the development of web and mobile applications, UI/UX design, and digital projects focused on delivering efficient and scalable technological solutions. </h3>
+## GitHub Stats
 
-###
+📊  Public Repositories: 5
+👥  Followers: 0
+👤  Following: 0
 
-<p align="left">I'm from Chihuahua, mexico<br>
-  <br>- 🔭 I’m working as freelancer developer 
-  <br>- 📚 I'm currently learning MCP, AI aplications and microservices
-  <br>- ⚡ In my free time i study, walk and play videogames</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Demasiadohuman0&show_icons=true&theme=radical)
 
-###
+## Recent Activity
 
-<h3 align="left">🛠 Language and tools</h3>
+- Updated the responsive design and languages on my [Portafolio](https://github.com/Demasiadohuman0/portafolio).
+- Enhanced responsive features on my [Portafolio](https://github.com/Demasiadohuman0/portafolio).
+- General updates and improvements on my [Portafolio](https://github.com/Demasiadohuman0/portafolio).
 
-###
+## Latest Blog Posts
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-plain-wordmark.svg" height="40" alt="ruby logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain-wordmark.svg" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/circleci/circleci-plain.svg" height="40" alt="circleci logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-</div>
+Currently, I do not have any blog posts. Stay tuned for updates!
 
-###
+## Connect with Me
 
-<h3 align="left">🔥   My Stats :</h3>
+{}
 
-###
+## Certifications
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
--->
+- [Certification Name](link-to-certificate) - Issuing organization, Year
