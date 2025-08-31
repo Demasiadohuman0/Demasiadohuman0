@@ -18,15 +18,18 @@
 
 ###
 
-<h1 align="center">hey there 👋</h1>
+<h1 align="center">Hey there 👋</h1>
 
 ###
 
-<h3 align="left">👩‍💻  About Me</h3>
+<h3 align="left">👩‍💻  About Me: I am a Software Developer and AI Specialist with a background that combines creativity, technical discipline, and strategic vision. My experience spans the development of web and mobile applications, UI/UX design, and digital projects focused on delivering efficient and scalable technological solutions. </h3>
 
 ###
 
-<p align="left">I'm ... from ....<br><br>- 🔭 I’m working as ...<br>- 📚 I'm currently learning ...<br>- ⚡ In my free time I ...</p>
+<p align="left">I'm from Chihuahua, mexico<br>
+  <br>- 🔭 I’m working as freelancer developer 
+  <br>- 📚 I'm currently learning MCP, AI aplications and microservices
+  <br>- ⚡ In my free time i study, walk and play videogames</p>
 
 ###
 
